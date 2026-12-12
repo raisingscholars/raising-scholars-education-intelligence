@@ -26,7 +26,7 @@ st.markdown("""
 Exploring historical UNESCO education indicators for Zambia.
 """)
 
-DATA_PATH = Path(__file__).resolve().parents[2] / "zambia_gender_disparity_dashboard.csv"
+DATA_PATH = Path(__file__).resolve().parent.parent / "zambia_gender_disparity_dashboard.csv"
 
 try:
     df = pd.read_csv(DATA_PATH)
