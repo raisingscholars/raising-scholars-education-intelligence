@@ -80,7 +80,7 @@ filtered_df = df[
 if filtered_df.empty:
     st.warning("No observations available for this period.")
     st.stop()
-
+col1, col2, col3, col4 = st.columns(4)
 col1.metric(
     "Observations",
     len(filtered_df)
@@ -101,52 +101,7 @@ col4.metric(
     f"{filtered_df['Gender_Gap'].mean():.2f}"
 )
 
-)
 
-col3.metric(
-    "Average Male Out-of-School Rate",
-    f"{filtered_df['Male_Rate'].mean():.2f}%"
-)
-
-col4.metric(
-    "Average Gender Gap (Percentage Points)",
-    f"{filtered_df['Gender_Gap'].mean():.2f}"
-)
-
-)
-
-col3.metric(
-    "Average Male Rate",
-    f"{filtered_df['Male_Rate'].mean():.2f}%"
-)
-
-col4.metric(
-    "Average Gender Gap",
-    f"{filtered_df['Gender_Gap'].mean():.2f}"
-)
-
-st.divider()
-
-# --------------------------------------------------
-# GENDER COMPARISON
-# --------------------------------------------------
-
-st.subheader("Female vs Male Out-of-School Rates")
-
-fig1 = px.line(
-    filtered_df.sort_values("YEAR"),
-    x="YEAR",
-    y=["Female_Rate", "Male_Rate"],
-    markers=True,
-    labels={
-        "YEAR": "Year",
-        "value": "Out-of-School Rate (%)",
-        "variable": "Gender"
-    },
-    title="Historical Out-of-School Rates"
-)
-
-st.plotly_chart(fig1, use_container_width=True)
 
 # --------------------------------------------------
 # GENDER DISPARITY TREND
