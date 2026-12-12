@@ -81,19 +81,38 @@ if filtered_df.empty:
     st.warning("No observations available for this period.")
     st.stop()
 
-# --------------------------------------------------
-# KEY PERFORMANCE INDICATORS
-# --------------------------------------------------
-
-st.subheader("Education Access Overview")
-
-col1, col2, col3, col4 = st.columns(4)
-
-col1.metric("Observations", len(filtered_df))
+col1.metric(
+    "Observations",
+    len(filtered_df)
+)
 
 col2.metric(
-    "Average Female Rate",
+    "Average Female Out-of-School Rate",
     f"{filtered_df['Female_Rate'].mean():.2f}%"
+)
+
+col3.metric(
+    "Average Male Out-of-School Rate",
+    f"{filtered_df['Male_Rate'].mean():.2f}%"
+)
+
+col4.metric(
+    "Average Gender Gap (Percentage Points)",
+    f"{filtered_df['Gender_Gap'].mean():.2f}"
+)
+
+)
+
+col3.metric(
+    "Average Male Out-of-School Rate",
+    f"{filtered_df['Male_Rate'].mean():.2f}%"
+)
+
+col4.metric(
+    "Average Gender Gap (Percentage Points)",
+    f"{filtered_df['Gender_Gap'].mean():.2f}"
+)
+
 )
 
 col3.metric(
