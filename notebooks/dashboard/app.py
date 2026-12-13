@@ -182,7 +182,7 @@ st.download_button(
 st.caption(
     "Data source: UNESCO Institute for Statistics (UIS). "
     "Historical observations; not a measure of current conditions."
-
+)
     
 # ------------------------------------------
 # EDUCATION POLICY INSIGHTS
