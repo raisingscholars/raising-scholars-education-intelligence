@@ -182,4 +182,101 @@ st.download_button(
 st.caption(
     "Data source: UNESCO Institute for Statistics (UIS). "
     "Historical observations; not a measure of current conditions."
+
+    
+# ------------------------------------------
+# EDUCATION POLICY INSIGHTS
+# ------------------------------------------
+
+st.divider()
+
+st.header("Education Policy Insights")
+
+st.markdown(
+    "This section translates historical education "
+    "indicators into practical insights for education "
+    "planning and policy discussions."
+)
+
+# Calculate average gender gap
+average_gap = filtered_df["Gender_Gap"].mean()
+
+# Identify the overall disparity pattern
+if average_gap > 1:
+    status = "Female Disadvantage"
+    interpretation = (
+        "Historical data indicates that female "
+        "out-of-school rates were higher than male rates."
+    )
+elif average_gap < -1:
+    status = "Male Disadvantage"
+    interpretation = (
+        "Historical data indicates that male "
+        "out-of-school rates were higher than female rates."
+    )
+else:
+    status = "Approximate Gender Parity"
+    interpretation = (
+        "Historical data indicates relatively small "
+        "differences between female and male rates."
+    )
+
+st.subheader("1. Key Finding")
+
+st.metric(
+    "Overall Gender Disparity",
+    f"{average_gap:.2f} percentage points",
+    status
+)
+
+st.info(interpretation)
+
+# Policy implications
+st.subheader("2. Policy Implications")
+
+if average_gap > 1:
+    st.write(
+        "- Education planners should investigate "
+        "barriers affecting girls' participation."
+    )
+    st.write(
+        "- Consider strengthening targeted interventions "
+        "to improve girls' access to education."
+    )
+elif average_gap < -1:
+    st.write(
+        "- Investigate factors contributing to boys' "
+        "higher out-of-school rates."
+    )
+    st.write(
+        "- Consider targeted retention and re-engagement "
+        "strategies for boys."
+    )
+else:
+    st.write(
+        "- Maintain inclusive education strategies "
+        "that support both girls and boys."
+    )
+    st.write(
+        "- Monitor emerging disparities across years."
+    )
+
+# Data interpretation
+st.subheader("3. Analytical Considerations")
+
+st.write(
+    f"The analysis covers {len(filtered_df)} historical "
+    f"observations between "
+    f"{filtered_df['YEAR'].min()} and "
+    f"{filtered_df['YEAR'].max()}."
+)
+
+st.caption(
+    "Important: These findings describe historical "
+    "patterns and do not establish the causes of "
+    "gender disparities or represent current conditions."
+)
+
+
+
 )
