@@ -11,6 +11,10 @@ The project demonstrates how education data can be transformed into accessible v
 **Explore the interactive dashboard:**  
 https://zambia-education-intelligence.streamlit.app/
 
+## Dashboard Preview
+
+![Zambia Education Intelligence Dashboard](dashboard-preview.png)
+
 ## Project Overview
 
 Access to education is central to human development, social equity and sustainable national development. However, understanding disparities in participation requires more than access to raw statistics.
