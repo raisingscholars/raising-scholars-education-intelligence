@@ -276,6 +276,7 @@ st.caption(
     "patterns and do not establish the causes of "
     "gender disparities or represent current conditions."
 )
+# End of dashboard application
 
 
 
