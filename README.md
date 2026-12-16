@@ -23,6 +23,13 @@ This project explores historical primary education out-of-school rates for girls
 
 The dashboard is designed for education professionals, researchers, development practitioners, policymakers and organisations working in education systems strengthening.
 
+## Project Case Study
+
+Explore the full project case study, including the education challenge, research question, data methodology, key findings, analytical approach and policy relevance.
+
+**[Read the Full Project Case Study](case-study.md)**
+
+
 ## Key Analytical Findings
 
 The current analysis covers 29 historical observations between 1972 and 2017.
