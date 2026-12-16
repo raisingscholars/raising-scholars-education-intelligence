@@ -202,13 +202,13 @@ st.markdown(
 average_gap = filtered_df["Gender_Gap"].mean()
 
 # Identify the overall disparity pattern
-if average_gap > 1:
+if average_gap > 0.5:
     status = "Female Disadvantage"
     interpretation = (
         "Historical data indicates that female "
         "out-of-school rates were higher than male rates."
     )
-elif average_gap < -1:
+elif average_gap < -0.5:
     status = "Male Disadvantage"
     interpretation = (
         "Historical data indicates that male "
@@ -234,7 +234,7 @@ st.info(interpretation)
 # Policy implications
 st.subheader("2. Policy Implications")
 
-if average_gap > 1:
+if average_gap > 0.5:
     st.write(
         "- Education planners should investigate "
         "barriers affecting girls' participation."
@@ -243,7 +243,7 @@ if average_gap > 1:
         "- Consider strengthening targeted interventions "
         "to improve girls' access to education."
     )
-elif average_gap < -1:
+elif average_gap < -0.5:
     st.write(
         "- Investigate factors contributing to boys' "
         "higher out-of-school rates."
