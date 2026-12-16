@@ -14,7 +14,15 @@ https://zambia-education-intelligence.streamlit.app/
 ## Dashboard Preview
 
 ![Zambia Education Intelligence Dashboard](dashboard-preview.png)
+## Research Article
 
+**Gender Disparities in Primary Education Access in Zambia: What Historical Education Data Tells Us About the Decisions We Must Make Today (1972–2017)**
+
+This independent, practitioner-led research examines historical gender disparities in primary education access in Zambia using publicly available UNESCO Institute for Statistics (UIS) data.
+
+The article presents the research context, methodology, findings, limitations and implications for contemporary education policy, research and investment.
+
+**[Read the full research article](research-article.md)**
 ## Project Overview
 
 Access to education is central to human development, social equity and sustainable national development. However, understanding disparities in participation requires more than access to raw statistics.
